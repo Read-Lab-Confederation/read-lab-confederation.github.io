@@ -21,6 +21,8 @@ Through a network of collaborations we have studied the genomes of a wide range 
 
 #### 2026
 
+Robinson JC, Berasategui A, Vidaurre Montoya Q, Rodrigues A, Sosa-Calvo J, Zimmerman Z, Christoper Y, Fernández-Marín H, Read TD, Gerardo NM. Comparative genomics of *Sympodiorosea* identifies genome evolution mediated through selective pressure on the metabolic gene repertoire. *G3 (Bethesda).* 2026;16(11):jkag251. [https://doi.org/10.1093/g3journal/jkag251](https://doi.org/10.1093/g3journal/jkag251)
+
 Sharma P, Dean D, Read TD. Detecting and typing *Chlamydia trachomatis* strains in metagenomes using the MetaChlam pipeline. *bioRxiv.* 2026;2026.08.18.745514. [https://doi.org/10.64898/2026.08.18.745514](https://doi.org/10.64898/2026.08.18.745514)
 
 Uwamanzu-Nna A, Olagoke O, Shi CX, Mengistie HD, Asfaha K, Read TD, Dean D. Ocular community state types reveal distinct microbial compositions among microbiomes with implications for trachoma control. *bioRxiv.* 2026;2026.07.16.738988. [https://doi.org/10.64898/2026.07.16.738988](https://doi.org/10.64898/2026.07.16.738988)
