@@ -8,7 +8,7 @@ type: "group"
 
 We are based in the School of Medicine, Division of Infectious Diseases at  Emory University in Atlanta, Georgia.
 
-{{< group "group_picture" "/images/group/group-2025.jpg" "December 2025 L-R, Charlotte, Ana, Tim, Megan, Katrina, Hannah" >}}
+{{< group "group_picture" "/images/group/group-2026-12-08.jpg" "December 2026 L-R: Tim, Megan, Katrina, Parul, Isabel, Abby" >}}
 
 ### Current Members
 
